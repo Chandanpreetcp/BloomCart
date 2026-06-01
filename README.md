@@ -92,12 +92,26 @@ BloomCart
 ## 📸 Screenshots
 
 ### Login Page
+![Login Page](screenshots/Login.png)
 
-> Add screenshots of:
-- Login Page
-- Signup Page
-- Product Page
-- Database Tables
+### Home Page
+![Home Page](screenshots/HomePage.png)
+
+### Categories Page
+![Categories Page](screenshots/Categories.png)
+
+### Products Page
+![Products Page](screenshots/Products.png)
+
+### Signup Page
+![Signup Page](screenshots/Signup.png)
+
+### Contact Us Page
+![Contact Us Page](screenshots/ContactUs.png)
+
+### About Us Page
+![About Us Page](screenshots/AboutUs.png)
+
 
 ## 🧠 Key Learning Outcomes
 
