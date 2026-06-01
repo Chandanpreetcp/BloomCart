@@ -78,6 +78,7 @@ BloomCart
 - User Registration
 - User Login
 - Secure credential handling
+- Jwt Authentication
 
 ### 📦 Product Module
 - Fetch products dynamically from database
