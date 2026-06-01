@@ -104,7 +104,7 @@ BloomCart
 ![Products Page](screenshots/Products.png)
 
 ### Signup Page
-![Signup Page](screenshots/Signup.png)
+![Signup Page](screenshots/SignUp.png)
 
 ### Contact Us Page
 ![Contact Us Page](screenshots/ContactUs.png)
