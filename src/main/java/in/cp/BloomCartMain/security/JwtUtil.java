@@ -1,7 +1,9 @@
 package in.cp.BloomCartMain.security;
 import java.security.Key;
 import java.util.Date;
+
 import org.springframework.stereotype.Component;
+
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.SignatureAlgorithm;
 import io.jsonwebtoken.security.Keys;
@@ -10,7 +12,7 @@ import io.jsonwebtoken.security.Keys;
 public class JwtUtil {
 	private final String SECRET = "mysecretkeymysecretkeymysecretkey12345";
 	private final Key key = Keys.hmacShaKeyFor(SECRET.getBytes());
-	
+
 	// generate token
 	public String generateToken(String email) {
 		return Jwts.builder()
@@ -20,7 +22,7 @@ public class JwtUtil {
 				.signWith(key,SignatureAlgorithm.HS256)
 				.compact();
 	}
-	
+
 	// extract Username
 	public  String extractUsername(String token) {
 		return Jwts.parserBuilder()
@@ -30,7 +32,7 @@ public class JwtUtil {
 				.getBody()
 				.getSubject();
 	}
-	
+
 	//validate token
 	public boolean validateToken(String token , String email) {
 		String extractedEmail = extractUsername(token);

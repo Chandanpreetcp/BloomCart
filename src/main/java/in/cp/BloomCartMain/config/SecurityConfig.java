@@ -17,7 +17,7 @@ import in.cp.BloomCartMain.security.JwtFilter;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
-	
+
 	@Autowired
 	private JwtFilter jwtFilter;
 	@Bean
@@ -43,12 +43,12 @@ public class SecurityConfig {
 				jwtFilter, UsernamePasswordAuthenticationFilter.class);
 		return http.build();
 	}
-	
+
 	@Bean
 	public PasswordEncoder passwordEncoder() {
 		return new BCryptPasswordEncoder();
 	}
-	
+
 	@Bean
 	public AuthenticationManager authenticationManager(
 			AuthenticationConfiguration config)throws Exception{

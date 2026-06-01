@@ -1,6 +1,5 @@
 package in.cp.BloomCartMain.controller;
 
-import in.cp.BloomCartMain.entities.User;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
@@ -10,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import in.cp.BloomCartMain.entities.User;
 import in.cp.BloomCartMain.repositories.UserRepository;
 import in.cp.BloomCartMain.security.JwtUtil;
 
@@ -24,20 +24,20 @@ public class AuthController {
 	private AuthenticationManager authenticationManager;
 	@Autowired
 	private JwtUtil jwtUtil;
-	
+
 	@PostMapping("/signup")
 	public String signup(@RequestBody User user) {
 		user.setPassword(passwordEncoder.encode(user.getPassword()));
 		userRepo.save(user);
 		return "User Registered Successfully";
 	}
-	
-	@PostMapping("/login") 
+
+	@PostMapping("/login")
 	public  String login(@RequestBody User user) {
 		authenticationManager.authenticate(
 				new
 				UsernamePasswordAuthenticationToken(
-						((in.cp.BloomCartMain.entities.User) user).getEmail(),
+						user.getEmail(),
 						user.getPassword()
 						)
 				);
