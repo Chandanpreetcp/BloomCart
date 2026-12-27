@@ -1,16 +1,10 @@
 console.log("Js is running");
-let cartCount = 0;
-
-const buttons =
-document.querySelectorAll(".cart-btn");
-
-const cartDisplay =
-document.getElementById("cart-count");
 
 
 
 function displayProducts(products) {
     let container = document.getElementById("productContainer");
+    if (!container || !Array.isArray(products) || products.length === 0) return;
 
     container.innerHTML = "";
 
