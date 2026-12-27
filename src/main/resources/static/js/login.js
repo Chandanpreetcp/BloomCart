@@ -37,6 +37,11 @@ loginForm.addEventListener("submit", async function(e){
 
         if(response.ok){
 
+            const token = await response.text();
+            if (token) {
+                localStorage.setItem("bloomcart_token", token);
+            }
+
             alert("Login Successful!");
 
             window.location.href = "index.html";
